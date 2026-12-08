@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:'poppins', sans-serif;
+    background-color: hwb(0 96% 4%);
+
+
+}
+h1{
+font-family:'dancing script', cursive;
+
+}
+h2{
+    font-family:'playfair display', serif;
+}.back{
+color: white;
+    background-image: url('dissert.jpg');
+    background-size:cover;
+    background-position: center;
+  
+
+    background-repeat: no-repeat;
+   
+}
+header{
+ background-color:rgba(75, 35, 90, 0.5);
+    display: flex;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    justify-content: space-between;
+    overflow: hidden;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}
+nav a{
+     /* padding: 10px 20px; */
+    border-radius:6px;
+    transition:all 0.3s ease-in-out; 
+    color: white;
+    text-decoration: none;
+    align-content:center;
+ 
+}
+.top{
+    /* display: flex; */
+    gap : 10px;
+    margin-top: 5%;
+    text-align:left;
+    margin-left: 10%; 
+}.top  p{
+    line-height:1.8;
+  margin-top: 10px;
+  margin-bottom: 10px;
+
+}.top button{
+margin-bottom: 10px;
+color:white;
+   
+
+}nav a.active{
+  background-color: rgba(185, 93, 50, 0.863);
+    font-weight: bold;
+
+}button{
+
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color:rgba(191, 162, 219,0.7);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-decoration:none;
+}button a{
+    color:white;
+    text-decoration: none;
+}
+main{
+    display:graid;
+    min-height: 100vh;
+    color: white;
+   
+    /* padding: 100px 20px; */
+    /* background:linear-gradient(to right, rgba(3, 68, 133, 0.8), rgba(195, 217, 238, 0.1)); */
+  
+    /* grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); */
+}
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+    color:black;
+
+
+}.card{
+    min-width:0;
+    box-sizing:border-box;
+    background: rgba(188, 183, 190, 0.5);
+    border-radius: 20px;
+}.about-card{
+    display:flex;
+    align-items:center;
+    gap: 20px;
+
+}
+.about-card > img{
+    margin-right: 20px;
+    
+    width:40%;
+    height:95%;
+    object-fit:cover;}
+.about-content{
+    flex:1;}
+    .card h2{
+        font-size: 28px;
+        margin-top: 10px;
+        color:#24132b;
+    }.card-btn{
+        background-color: rgba(124, 11, 119, 0.863);
+        display: inline-block;
+    }.food-list{
+        display:flex;
+        gap:12px;
+        justify-content:space-between;
+    }.food{
+        flex:1;
+        min-width:0;
+        text-align:center;
+    }.food img{
+        width:100%;
+    height:120px;
+        object-fit:cover;
+        border-radius: 15px;
+    }.food p{
+        margin-top:8px;
+       
+    }.sec_card_container{
+     
+        display:grid;
+        grid-template-columns:2fr 1fr;
+        gap: 15px;
+        padding: 20px;
+        color:black;
+    }.sec_card{
+        min-width:0;
+        box-sizing:border-box;
+        background: rgba(188, 183, 190, 0.5);
+        border-radius: 20px;
+    }.second{
+        
+        background-image:url('boba.png');
+        
+    }.second h2{
+        color:white;
+        text-align:center;
+        padding: 20px;
+    }.second p{
+        color:white;
+        text-align:center;
+        padding: 20px;
+    }.second button{
+
+        border-radius:10px;
+        display:block;
+        margin:2% 3%;
+        background-color: rgb(56, 15, 95);
+    }
+footer{
+    background-color:rgba(75, 35, 90, 0.5);
+    color: white;
+    justify-content:space-between;
+    
+   
+}
+@media(max-width:480px){
+
+
+    header {
+        flex-direction:column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction:row;
+        align-items: center;
+        gap: 15px;
+    }
+    @media(max-width:900px){
+        
+        .card-container{
+            display:grid;
+            grid-template-columns: 1fr;
+        }
+        
+    }@media(max-width:550px){
+        .about-card{
+            flex-direction:column;
+            text-align:stretch;
+        }
+        .about-card > img{
+            width:40%;
+            
+        }
+        .food-list{
+           flex-wrap:wrap;
+        }.food{
+            flex:0 0 28%;
+        }
+    }
+
+
+}
