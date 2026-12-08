@@ -83,7 +83,7 @@ color:white;
 }
 main{
     display:graid;
-    min-height: 100vh;
+    height: 100vh;
     color: white;
    
     /* padding: 100px 20px; */
